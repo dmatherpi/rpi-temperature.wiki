@@ -1,5 +1,3 @@
-# Project Overview
-
 Local temperature measurement, display and recording with Raspberry Pi
 
 Since 2011 I have undertaken a hobby project to create a hardware and software stack to achieve the following aims:
