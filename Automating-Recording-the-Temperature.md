@@ -1,1 +1,0 @@
-Once the ability to measure the temperate from the sensor has been established the next logical step is to record the output. This can be achieved using this file [record-temperature-text-file.py](https://github.com/dmatherpi/rpi-temperature/blob/133907f2a3824411680db38dcf5539fbd4c8f6f0/record-temperature-text-file.py).
