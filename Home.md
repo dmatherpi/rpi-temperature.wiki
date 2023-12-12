@@ -22,4 +22,8 @@ This project has taken many forms over a number of years and has existed in it's
 
 This project has benefitted from other people's open source code and the sharing of ideas and it is now time to give back. Throught this pubic repository I aim to share each component of this project in a replicatable format.
 
+### Future Project
+
+Next I'm planning to integrate my raspberry pi into Apple HomeKit to bring the temperature to the Home app and the Home app's widgets.
+
 Comments welcome.
