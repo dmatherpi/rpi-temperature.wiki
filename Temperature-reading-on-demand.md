@@ -1,1 +1,0 @@
-Temperature reading on demand
