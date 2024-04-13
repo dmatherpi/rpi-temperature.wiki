@@ -12,7 +12,7 @@ Since 2011 I have undertaken a hobby project to create a hardware and software s
 
 ### Where to Start
 
-[Getting Started](https://github.com/dmatherpi/rpi-temperature/wiki/Software)
+[Getting Started](https://github.com/dmatherpi/rpi-temperature/wiki/Getting-Started)
 
 [Hardware](https://github.com/dmatherpi/rpi-temperature/wiki/Hardware)
 
