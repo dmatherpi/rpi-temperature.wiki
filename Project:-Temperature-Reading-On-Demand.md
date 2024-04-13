@@ -2,7 +2,7 @@
 
 The aim of this project is to request the current sensor read out from the Raspberry Pi. The method is to remotely access the Pi via SSH and then to run a script on the pi which gets the reading and returns the value, in a useful way with the units too.
 
-The script used can be found here: [temperature-on-demand.py](https://github.com/dmatherpi/rpi-temperature/blob/main/temperature-on-demand.py)
+The script used can be found here: [temperature-on-demand.py](https://github.com/dmatherpi/rpi-temperature/blob/main/temperature-on-demand.py).
 
 The script can be run over SSH either within your LAN or via a VPN such as [Tailscale](https://tailscale.com) when looking for the temperature sensor data remotely.
 
