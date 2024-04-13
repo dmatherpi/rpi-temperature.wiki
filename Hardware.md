@@ -1,4 +1,4 @@
-A list of hardware required for the project
+A list of hardware required for the project.
 
 ### **Raspberry Pi**
 
