@@ -1,4 +1,4 @@
-## Getting Started
+### Introduction
 
 So you have purchased the hardware needed as listed in the [Hardware](https://github.com/dmatherpi/rpi-temperature/wiki/Hardware) page and you are ready to start.
 
