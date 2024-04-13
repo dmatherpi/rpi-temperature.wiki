@@ -19,7 +19,7 @@ Once the ability to measure the temperate from the sensor has been established t
 
 ### Projects
 
-* Temperature reading on demand
+* [Temperature Reading on Demand](https://github.com/dmatherpi/rpi-temperature/wiki/Projects#project-temperature-reading-on-demand)
 * Logging temperature data
 * LED frost warning
 * LED temperature zone
