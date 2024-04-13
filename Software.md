@@ -19,6 +19,8 @@ Once the ability to measure the temperate from the sensor has been established t
 
 ### Projects
 
+* Temperature reading on demand
+* Logging temperature data
 * LED frost warning
 * LED temperature zone
 * Seven segment display
